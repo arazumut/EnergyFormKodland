@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enerji Form</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Enerji Verimlilik Formu</h1>
+        <p>Lütfen aşağıdaki formu doldurun:</p>
+        
+        <!-- Form elementi - action ile nereye gideceğini, method ile nasıl gönderileceğini belirtir -->
+        <form action="{{ url_for('submit_form') }}" method="POST" class="energy-form">
+            
+            <!-- İsim alanı -->
+            <div class="form-group">
+                <label for="name">Ad Soyad</label>
+                <input type="text" name="name" id="name" placeholder="Adınızı ve soyadınızı girin" required>
+            </div>
+            
+            <!-- Görev 4. Kullanıcının e-postasını yazması için bir input elementi oluşturun -->
+            <div class="form-group">
+                <label for="email">E-posta</label>
+                <input type="email" name="email" id="email" placeholder="E-posta adresinizi girin" required>
+            </div>
+            
+            <!-- Adres alanı -->
+            <div class="form-group">
+                <label for="address">Adres</label>
+                <input type="text" name="address" id="address" placeholder="Adresinizi girin" required>
+            </div>
+            
+            <!-- Tarih alanı -->
+            <div class="form-group">
+                <label for="date">Tarih</label>
+                <input type="date" name="date" id="date" required>
+            </div>
+            
+            <!-- Gönder butonu -->
+            <button type="submit" class="submit-btn">Gönder</button>
+        </form>
+    </div>
+</body>
+</html>

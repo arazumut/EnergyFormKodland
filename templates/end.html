@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enerji Verimlilik Hesaplayıcısı</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Enerji Verimlilik Hesaplayıcısı</h1>
+        <p>Dünyayı daha çevreci bir yer yapmak ister misiniz? Formu doldurun ve sizin için bir çevre yapısı oluşturalım!</p>
+        
+        <!-- Görev 3. Kullanıcıyı forma yönlendirecek bir bağlantı oluşturun -->
+        <a href="{{ url_for('form') }}" class="main__link">Formu doldurun</a>
+    </div>
+</body>
+</html>
